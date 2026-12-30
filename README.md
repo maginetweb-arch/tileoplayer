@@ -1,17 +1,18 @@
-Tileo Player
-# TVITA 🇮🇹  
-[![Version](https://img.shields.io/badge/version-1.0.0-orange.svg)](https://github.com/maginetweb-arch/trwnet)  
+# ⚠️ REPOSITORY CHIUSO / ARCHIVIATO
 
-Webplayer IPTV 
-https://maginetweb-arch.github.io/tileoplayer/
+Questo repository non è più attivo né aggiornato. 
 
-IPTV-Italia
-Questa repository contiene tutti i link ai principali canali TV italiani in file m3u da aprire con un qualsiasi programma che supporti iptv playlist. 
-  
+Il progetto **TVITALIA** è stato spostato ufficialmente sul nuovo profilo e continuerà a essere aggiornato al seguente indirizzo:
 
-Lista Smart TV | https://maginetweb-arch.github.io/tileoplayer/tvita.m3u
+👉 **[https://github.com/tileotv/TVITALIA](https://github.com/tileotv/TVITALIA)**
 
-Lista Smartphone/Tablet | https://maginetweb-arch.github.io/tileoplayer/atvita.m3u  
-  
-Lista Raw | https://raw.githubusercontent.com/maginetweb-arch/TVITALIA/refs/heads/main/iptvit.m3u
+---
 
+### 🔗 Nuovi link diretti alle liste aggiornate:
+Iptv Player Smart Tv Lista | https://tileotv.github.io/TVITALIA/iptvit.m3u
+
+Smartphone Tablet Android e Apple Lista | https://tileotv.github.io/TVITALIA/iptvit2.m3u
+
+Raw List Lista | https://raw.githubusercontent.com/tileotv/TVITALIA/refs/heads/main/iptvit.m3u
+
+*Si prega di aggiornare i propri preferiti e i link nei player IPTV con i nuovi indirizzi qui sopra.*
